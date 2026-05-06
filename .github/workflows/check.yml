@@ -30,5 +30,6 @@ jobs:
           DB_SSL: "true"
           CONCURRENCY: "5"
           REQUEST_DELAY: "0.8"
+          CHECK_LIMIT: "5000"
           PYTHONUNBUFFERED: "1"
         run: python -u main.py check
