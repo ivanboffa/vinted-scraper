@@ -3,7 +3,7 @@
 [![Tests](https://github.com/ivanboffa/vinted-scraper/actions/workflows/tests.yml/badge.svg)](https://github.com/ivanboffa/vinted-scraper/actions/workflows/tests.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A production-grade data pipeline that tracked the **full lifecycle of second-hand
+A data pipeline that tracked the **full lifecycle of second-hand
 clothing listings** on [vinted.it](https://www.vinted.it) — from the moment an item
 appeared in the catalog to the moment it sold or was withdrawn — in order to answer
 a question the platform never exposes: *what actually makes an item sell?*
